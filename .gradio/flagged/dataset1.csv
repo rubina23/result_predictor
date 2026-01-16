@@ -1,0 +1,4 @@
+Gender,Age,Address,Family Size,Parent Status,Mother's Edu,Father's Edu,Mother's Job,Father's Job,Relationship,Smoker,Tuition Fee,Time with Friends,SSC Result (GPA),output,timestamp
+F,18,Rural,LE3,Together,3,3,Health,Teacher,Yes,No,7,4,4,Predicted HSC Result: 3.18,2026-01-16 11:09:57.909808
+F,18,Rural,LE3,Together,3,3,Health,Teacher,Yes,No,7,4,4,Predicted HSC Result: 3.18,2026-01-16 11:10:01.561377
+M,19,Rural,GT3,Apart,2,3,Health,Teacher,Yes,Yes,200,2,5,Predicted HSC Result: 4.32,2026-01-16 11:35:43.497148
